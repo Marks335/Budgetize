@@ -1,7 +1,7 @@
-================================================================================
+
   BUDGETIZE
   Student Budget Tracker
-================================================================================
+
 
   A full-stack web application that helps students manage their money.
   Track daily expenses, set budgets, create financial goals, and maintain
